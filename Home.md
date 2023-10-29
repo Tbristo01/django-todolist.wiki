@@ -72,22 +72,22 @@ Now, you're all set to work within your virtual environment! 🐍
 Proceed with the above prerequisites to ensure a smooth Docker setup. 🛠️
 
 
-# Docker Guide for Django App 🐳
+# 🐳 Docker Guide for Django App 
 
-## 1. Build the Docker Image:
+####  1. Build the Docker Image:
 Build your Docker image using the provided Dockerfile in the current directory:
 <pre>docker build -t my-django-app .</pre>
 
-## 2. Run the Docker Container:
+####  2. Run the Docker Container:
 Execute the Django app within a Docker container, mapping port 8000 of your machine to port 8000 of the container:
 
 <pre>docker run -p 8000:8000 my-django-app</pre>
 
-## 3. Access the Django App:
+####  3. Access the Django App:
 Open a web browser and go to:
 http://localhost:8000
 
-## 4. Stop the Docker Container:
+####  4. Stop the Docker Container:
 First, identify the container ID with:
 
 <pre>docker ps</pre>
