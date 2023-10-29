@@ -7,6 +7,6 @@ Dive into the simplistic brilliance of Django-Todolist, encapsulating core web a
 - **Engaging Interactive UI**: Enhancing task management with a user-friendly touch.
 
 
-📘 Django-Todolist: Local Setup Guide
+# 📘 Django-Todolist: Local Setup Guide
 
 Welcome to Django-Todolist! Get your hands dirty with the local setup.
