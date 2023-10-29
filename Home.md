@@ -12,7 +12,7 @@ Dive into the simplistic brilliance of Django-Todolist, encapsulating core web a
 **Dive right into it! Just make sure you're on Python >= 3.8 (because of Django 4).**
 
 
-1. install Requirements:
+1. Install Requirements:
 <pre>pip install -r requirements.txt</pre>
 2. Migrate Database:
 <pre>python manage.py migrate</pre>
