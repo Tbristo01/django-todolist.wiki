@@ -47,8 +47,8 @@ Now, you're all set to work within your virtual environment! 🐍
 
 ✨ All set? Access the magic:
 
-🛠️ [API Dashboard](http://localhost:8000/api/)
-🏠 [Landing Page](http://localhost:8000/)
+🛠️ API Dashboard - (http://localhost:8000/api/)
+🏠 Landing Page  - (http://localhost:8000/)
 
 
 # 📌 Prerequisites for Running a Dockerfile:
