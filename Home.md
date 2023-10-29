@@ -13,11 +13,11 @@ Dive into the simplistic brilliance of Django-Todolist, encapsulating core web a
 
 
 - install Requirements:
-pip install -r requirements.txt
+'pip install -r requirements.txt'
 - Migrate Database:
-python manage.py migrate
+'python manage.py migrate'
 - Ignite the Server!
-python manage.py runserver
+'python manage.py runserver'
 
 ✨ All set? Access the magic:
 
