@@ -1,0 +1,46 @@
+# 📌 Prerequisites for Running a Dockerfile:
+
+1. **Docker Engine**:
+   - Windows & Mac: Download from Docker's official site (https://www.docker.com/products/docker-desktop).
+   - Linux: Install using your distribution's package manager.
+
+2. **User Permissions**:
+   - On Linux: Use 'sudo' or add your user to the 'docker' group.
+
+3. **Hardware Virtualization**:
+   - Ensure it's enabled in your BIOS settings.
+
+4. **Internet Connection**:
+   - Required for downloading base images.
+
+5. **Dockerfile**:
+   - The script that defines your container.
+
+Proceed with the above prerequisites to ensure a smooth Docker setup. 🛠️
+
+
+# 🐳 Docker Guide for Django App 
+
+####  1. Build the Docker Image:
+Build your Docker image using the provided Dockerfile in the current directory:
+<pre>docker build -t my-django-app .</pre>
+
+####  2. Run the Docker Container:
+Execute the Django app within a Docker container, mapping port 8000 of your machine to port 8000 of the container:
+
+<pre>docker run -p 8000:8000 my-django-app</pre>
+
+####  3. Access the Django App:
+Open a web browser and go to:
+http://localhost:8000
+
+####  4. Stop the Docker Container:
+First, identify the container ID with:
+
+<pre>docker ps</pre>
+
+Next, stop the container using its ID:
+
+<pre>docker stop [CONTAINER_ID]</pre>
+
+That's it! You've successfully built, executed, and stopped your Django app using Docker. Enjoy developing! 🚀
