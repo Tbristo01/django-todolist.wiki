@@ -11,19 +11,15 @@ Dive into the simplistic brilliance of Django-Todolist, encapsulating core web a
 
 **Dive right into it! Just make sure you're on Python >= 3.8 (because of Django 4).**
 
-Install Requirements:
-bash
-Copy code
+
+- install Requirements:
 pip install -r requirements.txt
-Migrate Database:
-bash
-Copy code
+- Migrate Database:
 python manage.py migrate
-Ignite the Server!
-bash
-Copy code
+- Ignite the Server!
 python manage.py runserver
+
 ✨ All set? Access the magic:
 
-🛠️ API Dashboard
-🏠 Landing Page
+🛠️ [API Dashboard](http://localhost:8000/api/)
+🏠 [Landing Page](http://localhost:8000/)
