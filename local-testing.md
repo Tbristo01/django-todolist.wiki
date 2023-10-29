@@ -40,25 +40,3 @@ Now, you're all set to work within your virtual environment! 🐍
 
 🛠️ API Dashboard - (http://localhost:8000/api/)
 🏠 Landing Page  - (http://localhost:8000/)
-
-
-# 📌 Prerequisites for Running a Dockerfile:
-
-1. **Docker Engine**:
-   - Windows & Mac: Download from Docker's official site (https://www.docker.com/products/docker-desktop).
-   - Linux: Install using your distribution's package manager.
-
-2. **User Permissions**:
-   - On Linux: Use 'sudo' or add your user to the 'docker' group.
-
-3. **Hardware Virtualization**:
-   - Ensure it's enabled in your BIOS settings.
-
-4. **Internet Connection**:
-   - Required for downloading base images.
-
-5. **Dockerfile**:
-   - The script that defines your container.
-
-Proceed with the above prerequisites to ensure a smooth Docker setup. 🛠️
-

@@ -19,6 +19,8 @@
 Proceed with the above prerequisites to ensure a smooth Docker setup. 🛠️
 
 
+
+
 # 🐳 Docker Guide for Django App 
 
 ####  1. Build the Docker Image:
