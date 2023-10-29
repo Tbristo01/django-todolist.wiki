@@ -7,8 +7,9 @@ Dive into the simplistic brilliance of Django-Todolist, encapsulating core web a
 - **Engaging Interactive UI**: Enhancing task management with a user-friendly touch.
 
 
+# 🚀 Django Quick Start Guide For Local Testing.
 
-📘 **Setting Up a Python Virtual Environment**:
+**NOTE**: When you need to deploy and run Python scripts that others have written, it’s important to run those in a well-managed Python environment. Otherwise, you run the risk of dependency conflicts, disorganization, and once-working scripts suddenly failing.
 
 1. **Install `virtualenv`** (if not installed):
 
@@ -31,17 +32,11 @@ Dive into the simplistic brilliance of Django-Todolist, encapsulating core web a
   ```
   source venv_name/bin/activate
   ```
-
 4. **Deactivate** (when done):
 
 Now, you're all set to work within your virtual environment! 🐍
 
-
-
-# 🚀 Django Quick Start Guide For Local Testing.
-
 **Dive right into it! Just make sure you're on Python >= 3.8 (because of Django 4).**
-
 
 1. Install Requirements:
 <pre>pip install -r requirements.txt</pre>
