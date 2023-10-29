@@ -1,4 +1,4 @@
-# Django-Todolist: Your Digital Task Companion
+# Django-Todolist: Your Digital Task Companion !
 
 Dive into the simplistic brilliance of Django-Todolist, encapsulating core web app functionalities:
 
