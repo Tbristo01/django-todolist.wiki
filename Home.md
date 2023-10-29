@@ -25,14 +25,22 @@ Dive into the simplistic brilliance of Django-Todolist, encapsulating core web a
 🏠 [Landing Page](http://localhost:8000/)
 
 
-# 🛡️ **GitGuardian**: Guardian of Secrets
+# 📌 Prerequisites for Running a Dockerfile:
 
-Welcome to **GitGuardian**, the sentinel of the coding realm! 
+1. **Docker Engine**:
+   - Windows & Mac: Download from Docker's official site (https://www.docker.com/products/docker-desktop).
+   - Linux: Install using your distribution's package manager.
 
-Ever let a secret slip in your code? With the vast sea of repositories, both public and private, it's a common oversight. **GitGuardian** stands as your reliable protector, ensuring that no precious secret, like API keys or database credentials, is left exposed.
+2. **User Permissions**:
+   - On Linux: Use 'sudo' or add your user to the 'docker' group.
 
-- **Primary Mission**: Detecting and addressing the accidental exposure of secrets.
-- **Vigilance**: Always on guard, from sprawling public repositories to the private corridors of code.
-- **Protection**: Safeguarding against potential security vulnerabilities.
+3. **Hardware Virtualization**:
+   - Ensure it's enabled in your BIOS settings.
 
-With GitGuardian by your side, your coding journey is both fearless and secure.
+4. **Internet Connection**:
+   - Required for downloading base images.
+
+5. **Dockerfile**:
+   - The script that defines your container.
+
+Proceed with the above prerequisites to ensure a smooth Docker setup. 🛠️
