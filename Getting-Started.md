@@ -9,7 +9,7 @@ In the world of software, ensuring that changes are tracked, managed, and merged
 - **Automation with GitHub Actions**: Simplify your CI/CD pipelines, automate workflows, and enhance the developer experience. With GitHub Actions, orchestrate any workflow, from simple to complex, all within the GitHub ecosystem.
 
 Leverage GitHub's extensive suite of tools and integrations to drive your software projects towards excellence.
-
+LINK TO DOC : https://docs.github.com/en/get-started
 
 # **GitGuardian**: Comprehensive Code Security Solution
 
@@ -23,6 +23,7 @@ The inadvertent exposure of sensitive information within code repositories, be i
 
 With GitGuardian's advanced capabilities, ensure that your codebase remains secure and compliant.
 
+LINK TO DOC : https://docs.gitguardian.com/ggshield-docs/getting-started
 
 # **Trivy**: Championing Container Security Excellence
 
@@ -35,6 +36,7 @@ In the complex ecosystem of containerized applications, ensuring steadfast secur
 - **Extensive Coverage**: Boasting a robust vulnerability database to ensure thorough and proactive protection.
 
 Place your trust in Trivy's unparalleled capabilities to fortify your containerized applications with industry-leading security standards.
+LINK TO DOC : https://aquasecurity.github.io/trivy/v0.20.2/getting-started/installation/
 
 # **CodeQL**: Elevating Code Analysis to New Heights
 
@@ -47,6 +49,7 @@ In an era where code security is of utmost importance, having a tool to detect v
 - **Proactive Security**: Utilizing a vast database of queries to detect potential vulnerabilities proactively.
 
 Rely on CodeQL's exceptional capabilities to elevate your code security and analysis to industry-leading standards.
+LINK TO DOC : https://docs.github.com/en/code-security/codeql-cli/getting-started-with-the-codeql-cli/setting-up-the-codeql-cli
 
 # **Docker Hub**: Centralizing Container Distribution
 
@@ -59,6 +62,7 @@ In the modern era of container orchestration and microservices, having a central
 - **Collaborative Ecosystem**: Fostering a community-driven space where developers can find, share, and collaborate on containerized applications.
 
 Trust in Docker Hub's robust and user-friendly features to streamline your container management and elevate your application distribution strategy.
+LINK TO DOC :https://docs.docker.com/docker-hub/
 
 # **Test-Driven Development (TDD)**: Cultivating Quality from the Start
 
@@ -71,7 +75,7 @@ In a world where software is expected to perform flawlessly, ensuring reliabilit
 - **Best Practices**: Following TDD involves understanding and implementing the "Red-Green-Refactor" cycle: write a failing test (Red), write the minimal code to make it pass (Green), and then optimize and clean up the code (Refactor).
 
 Embrace TDD's best practices to ensure your software development process is efficient, your code is high-quality, and your product aligns perfectly with the expected outcomes.
-
+LINK TO DOC :   https://test-driven-django-development.readthedocs.io/en/latest/
 
 # **Amazon EC2**: Revolutionizing Web Hosting Solutions
 
@@ -84,7 +88,7 @@ In today's digital landscape, where uninterrupted online presence is non-negotia
 - **Flexible Hosting Solutions**: Providing a variety of instance types and configurations, allowing you to optimize costs and performance according to your application's requirements.
 
 Leverage Amazon EC2's robust capabilities to host your web applications, ensuring reliability, scalability, and operational excellence.
-
+LINK TO DOC : https://aws.amazon.com/ec2/getting-started/
 
 # **AWS CloudWatch**: Elevating Instance Monitoring to the Next Level
 
@@ -97,3 +101,4 @@ In an environment where instant insights and rapid response to system performanc
 - **Alerts and Insights**: Empowering users with the ability to set custom alarms and automatically react to changes in your AWS resources.
 
 Trust in AWS CloudWatch's potent capabilities to keep a vigilant eye on your instances, ensuring operational excellence and preemptive response to any anomalies.
+LINK TO DOC : https://aws.amazon.com/cloudwatch/getting-started/
