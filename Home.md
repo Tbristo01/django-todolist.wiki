@@ -29,6 +29,8 @@ Open http://localhost:8000 in your browser.
 
 ✅ Done!```
 
+NOTE : YOU CAN ALWAYS UTIZLE - quick_start.py 
+
 # ⚙️ TOOLS BEING USED IN THE PIPELINE
 - :octocat: **GitHub**: Used for version control.
 - :gear: **GitHub Actions**: Used as the CI/CD tool for automating workflows.
