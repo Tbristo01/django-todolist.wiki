@@ -40,3 +40,6 @@ Now, you're all set to work within your virtual environment! 🐍
 
 🛠️ API Dashboard - (http://localhost:8000/api/)
 🏠 Landing Page  - (http://localhost:8000/)
+
+
+NOTE : YOU CAN ALWASY UTIZLE - quick_start.py 
