@@ -29,4 +29,13 @@ Open http://localhost:8000 in your browser.
 
 ✅ Done!```
 
-This is a concise guide that gets directly to the point. I've integrated minimal emoji for clarity and emphasis.
+# ⚙️ TOOLS BEING USED IN THE PIPELINE
+- :octocat: **GitHub**: Used for version control.
+- :gear: **GitHub Actions**: Used as the CI/CD tool for automating workflows.
+- :shield: **GitGuardian**: Used to scan the codebase for exposed secrets, IP addresses, and API keys.
+- :mag: **CodeQL**: Used for static code analysis to find vulnerabilities in the code.
+- :whale: **Docker**: Used to build container images for the application.
+- :microscope: **Trivy**: Used to scan the Docker images for vulnerabilities.
+- :white_check_mark: **Django Test Framework**: Used to write and execute test cases for the Django application.
+- :package: **Docker Hub**: Used to host and share the Docker images.
+- :cloud: **Amazon EC2**: Used to host and run the web application.
