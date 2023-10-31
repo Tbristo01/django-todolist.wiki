@@ -1,3 +1,5 @@
+![Screenshot 1](pics/pre-prod.png)
+
 # **GitHub**: Pioneering Version Control and Automation
 
 Welcome to **GitHub**, the cornerstone of collaborative software development.
