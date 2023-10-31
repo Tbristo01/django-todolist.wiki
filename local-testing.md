@@ -42,4 +42,3 @@ Now, you're all set to work within your virtual environment! 🐍
 🏠 Landing Page  - (http://localhost:8000/)
 
 
-NOTE : YOU CAN ALWASY UTIZLE - quick_start.py 
